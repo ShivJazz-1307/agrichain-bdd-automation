@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+reports/*
+!reports/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+pretty.output
